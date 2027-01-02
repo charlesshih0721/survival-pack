@@ -1,21 +1,18 @@
 # survival-pack
 
-生存服的材質包。
+生存服的材質包。玩家進伺服器時，Minecraft 會自動下載，一般不用自己裝。
 
-## ⬇ [點這裡直接下載材質包（22 MB）](https://github.com/charlesshih0721/survival-pack/raw/main/pack-207fb576492f03e77470d345e9a2a44c6faaaf92.zip)
+## 自動下載一直失敗？自己下載
 
-版本：2027-01-03
+### 👉 [按這裡下載 survival-pack.zip](https://raw.githubusercontent.com/charlesshih0721/survival-pack/main/survival-pack.zip)
 
-平常進伺服器時，Minecraft 會自動下載，不用自己裝。**一直下載失敗的人才需要照下面做：**
+1. 下載好，**不要解壓縮**
+2. Minecraft → 選項 → 資源包 → 打開資源包資料夾，把 zip 放進去
+3. 回到遊戲，把它移到右邊「已選擇」，按「完成」
+4. 進伺服器，輸入 `/pack`，按「我自己裝好了」
 
-1. 點上面的連結，下載 zip 檔，**不要解壓縮**
-2. 打開 Minecraft → 選項 → 資源包 → 打開資源包資料夾
-3. 把 zip 檔放進那個資料夾
-4. 回到遊戲，把它移到右邊「已選擇」的**最上面**，按完成
-5. 再進伺服器
+材質包更新以後，要回來這裡重新下載一次，把舊的換掉。
 
-材質包更新以後，要回來這裡重新下載一次，並刪掉舊的。
-
----
+## 授權
 
 麻將模型來自 MahjongCraft（MIT，Copyright (c) 2021 doublemoon1119），授權全文在材質包裡。
